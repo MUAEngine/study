@@ -44,7 +44,7 @@ a note about a project that no longer exists.
 | Flax Engine | C++ / C# | custom, source-available | [flax.md](teardowns/flax.md) |
 | ash-engine | C++ / Qt | MIT | [ash-engine.md](teardowns/ash-engine.md) |
 | FluidX3D | C++ / OpenCL | custom, non-commercial | [fluidx3d.md](teardowns/fluidx3d.md) |
-| Mitsuba 3 | C++ / Python | BSD-3-Clause | [mitsuba3.md](teardowns/mitsuba3.md) |
+| Mitsuba 3 | C++ / Python | BSD-3-Clause | [mitsuba3.md](teardowns/mitsuba3.md) — **source-level** |
 | ZLUDA | Rust | Apache-2.0 / MIT | [zluda.md](teardowns/zluda.md) |
 | Nuklear | C | MIT / Unlicense | [nuklear.md](teardowns/nuklear.md) |
 | Fission | C++ | MIT | [fission.md](teardowns/fission.md) |
