@@ -244,8 +244,15 @@ everything, because an offline renderer builds it once per scene. A game
 rebuilds it sixty times a second, and flattening a thousand-node hierarchy every
 frame is a cost it may not want to pay — which is what incremental or cached
 lowering exists to avoid, at the price of a dirty-tracking scheme that is itself
-a source of bugs. We will have to pick, and the measurement that decides it does
-not exist yet.
+a source of bugs.
+
+**Answered, 2026-12-28: flatten everything, every frame.** `mua-scene`'s
+lowering pass measures at **0.025 µs per node**, linear — 6,000 nodes in 149 µs,
+which is 0.9% of a 16 ms frame for a 500-figure crowd
+([`samples/articulated`](https://github.com/MUAEngine/samples/tree/main/examples/articulated)
+prints the table). The dirty-tracking scheme is not worth its own bugs at
+anything near this scale, and the question can be reopened by the same
+measurement if a scene ever gets large enough to change the answer.
 
 ---
 
